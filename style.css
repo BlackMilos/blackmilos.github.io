@@ -41,3 +41,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 .video{margin:24px 0 8px;text-align:center}
 .video video{display:block;margin:0 auto;width:100%;max-width:360px;height:auto;background:#000;border:3px solid var(--edge);border-radius:8px}
 .video p{margin:8px 0 0;font-size:14px}
+.news b{color:var(--brass);font-weight:600}
